@@ -1,48 +1,26 @@
-# Bộ code base để bắt đầu học khóa MERN Stack trên YouTube của mình nhé các bạn!
-# Base project for my MERN Stack Course - Build Trello App on YouTube!
+#1
+Setup code base, clean code (eslint, prettierrc)
 
-- Link YouTube Playlist: (Sắp có...)
+#2
+Dark-Light mode with Mui
 
-- Link Download Full Source Code hoàn chỉnh của bộ này và ủng hộ mình: (Sắp có...)
+#3
+Create layout
 
-## Requirements - Thông tin của bộ Code Base này - Chuẩn các phiên bản dưới đây để bắt đầu học: (Semantic Versioning)
+#4
+Refactor project structure
 
-* **nodejs = v18.16.0**
-* **npm = v9.5.1**
-* **yarn = v1.22.19**
+#5
+Code Appbar => theme override => Responsive => Refactor: Cleanup and readability
 
-* **"react": "^18.2.0"**
-* **"react-dom": "^18.2.0"**
-* **"@types/react": "^18.0.28"**
-* **"@types/react-dom": "^18.0.11"**
+#6
+Code Boadbar => Refactor: Cleanup and readability
 
-* **"vite": "^4.3.2"**
-* **"@vitejs/plugin-react-swc": "^3.0.0"**
+#7
+Code BoardContent => Refactor: Cleanup and readability
 
-* **"eslint": "^8.38.0"**
-* **"eslint-plugin-react": "^7.32.2"**
-* **"eslint-plugin-react-hooks": "^4.6.0"**
-* **"eslint-plugin-react-refresh": "^0.3.4"**
+#8
+Test with mockdata
 
-## Hướng dẫn clone Repo code này về máy các bạn chuẩn nhất ở đây nhé:
-
-- Link: (Sắp có...)
-
-
-## About Me - Thông tin về mình:
-
-Author: Trungquandev - Một Lập Trình Viên & CodeTQ
-
-Blog: https://trungquandev.com/
-
-CV: https://cv.trungquandev.com/
-
-YouTube 01 (Trungquandev - Một Lập Trình Viên): https://www.youtube.com/@trungquandev
-
-YouTube 02 (CodeTQ): https://www.youtube.com/@code-tq
-
-"Learning new everyday not the copycat of yesterday!"
-
-"A bit of fragrance clings to the hand that gives flowers!"
-
-Thanks for watching!
+#9
+apply dndkit for drag and drop
